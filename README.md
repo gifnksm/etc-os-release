@@ -8,7 +8,7 @@
 [![License: MIT OR Apache-2.0](https://img.shields.io/crates/l/etc-os-release.svg?style=flat-square)](#license)
 [![crates.io](https://img.shields.io/crates/v/etc-os-release.svg?logo=rust&style=flat-square)](https://crates.io/crates/etc-os-release)
 [![docs.rs](https://img.shields.io/docsrs/etc-os-release.svg?logo=docs.rs&style=flat-square)](https://docs.rs/etc-os-release)
-[![Rust: ^1.94.0](https://img.shields.io/badge/rust-^1.94.0-93450a.svg?logo=rust&style=flat-square)](https://doc.rust-lang.org/cargo/reference/manifest.html#the-rust-version-field)
+[![Rust: ^1.94.0](https://img.shields.io/badge/rust-%5E1.94.0-93450a.svg?logo=rust&style=flat-square)](https://doc.rust-lang.org/cargo/reference/manifest.html#the-rust-version-field)
 [![GitHub Actions: CI](https://img.shields.io/github/actions/workflow/status/gifnksm/etc-os-release/ci.yml.svg?label=CI&logo=github&style=flat-square)](https://github.com/gifnksm/etc-os-release/actions/workflows/ci.yml)
 [![Codecov](https://img.shields.io/codecov/c/github/gifnksm/etc-os-release.svg?label=codecov&logo=codecov&style=flat-square)](https://codecov.io/gh/gifnksm/etc-os-release)
 <!-- cargo-sync-rdme ]] -->
