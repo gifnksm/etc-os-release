@@ -48,7 +48,7 @@ date = ["dep:jiff"]
 url = ["dep:url"]
 
 [dependencies]
-indexmap = "2.14.2"
+indexmap = "2.15.0"
 jiff = { version = "1.1.1", default-features = false, features = ["std"], optional = true }
 thiserror = "2.0.21"
 url = { version = "2.5.9", default-features = false, optional = true }
