@@ -2,7 +2,7 @@
 name = "etc-os-release"
 version = "0.2.0"
 edition = "2024"
-rust-version = "1.94.0"
+rust-version = "1.94"
 description = "Parse /etc/os-release file"
 repository = "https://github.com/gifnksm/etc-os-release"
 license = "MIT OR Apache-2.0"
